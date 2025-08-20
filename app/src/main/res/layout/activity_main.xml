@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical"
+    android:padding="10dp"
+    android:background="#F5F5F7"
+    >
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="আল্লাহ তাআলা প্রিয়নবি সাল্লাল্লাহু আলাইহি ওয়া সাল্লামকে প্রত্যেক নামাজের পর তাসবিহ পড়ার আদেশ করেছেন। আল্লাহ তাআলার বাণী, ‘ফাসাব্বিহহু আদবারাস সুজুদ’ দ্বারা তিনি এ অর্থ করেছেন। এর মানে ‘এবং সিজদাসমূহের সমাপ্তির পর’ অর্থাৎ নামাজ শেষে তাসবিহ পড়।’ (বুখারি)| ৩৪ বার আল্লাহু আকবার,, ৩৩ বার আল-হামদু লিল্লাহ,, ৩৩ বার সুবহানাল্লাহ"
+        android:textSize="25sp"
+        android:gravity="center"
+        android:textStyle="bold"
+        android:textColor="#212121"
+        android:background="#D1C4E9"
+        android:layout_marginBottom="10dp"
+        />
+
+    <TextView
+        android:id="@+id/txtTV"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="আল্লাহু আকবার"
+        android:textSize="25sp"
+        android:layout_marginBottom="10dp"
+        android:gravity="center"
+        android:layout_marginTop="10dp"
+        android:textStyle="bold"
+        android:textColor="#212121"
+        android:background="#B39DDB"
+        android:padding="10dp"
+        />
+
+    <TextView
+        android:id="@+id/txtCount"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:text="0"
+        android:textSize="40sp"
+        android:textColor="#1B5E20"
+        android:gravity="center"
+        android:background="#C8E6C9"
+        android:tag="black"
+        android:padding="10dp"
+        />
+
+    <Button
+        android:id="@+id/btnAdd"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Add"
+        android:textSize="25sp"
+        android:backgroundTint="#7E57C2"
+        android:textColor="#FFFFFF"
+        />
+
+    <Button
+        android:id="@+id/btnReset"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Reset"
+        android:textSize="25sp"
+        android:backgroundTint="#EF5350"
+        android:textColor="#FFFFFF"
+        />
+
+</LinearLayout>
